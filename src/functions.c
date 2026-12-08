@@ -18,14 +18,14 @@ int check_interval(Equation eq, double a, double b) {
     return 0;
 }
 
-int load_equations(const char *filename, Equation *eqs, int max_count) {
+int load_equations(const char *filename, Equation *eqs, int max_eqs) {
     FILE *file = fopen(filename, "r");
     if (!file) return 0;
 
     char line[256];
     int count = 0;
 
-    while (fgets(line, sizeof(line), file) && count < max_count) {
+    while (fgets(line, sizeof(line), file) && count < max_eqs) {
         int id;
         char name[100];
         double a, b;
