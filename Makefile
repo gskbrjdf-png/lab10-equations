@@ -7,10 +7,10 @@ OBJS = $(SRCS:.c=.o)
 all: $(TARGET)
 
 $(TARGET): $(OBJS)
-  $(CC) $(CFLAGS) -o $(TARGET) $(OBJS) -lm
+	gcc $(CFLAGS) -o $(TARGET) $(OBJS) -lm
 
 %.o: %.c
-  $(CC) $(CFLAGS) -c $< -o $@
+	gcc $(CFLAGS) -c $< -o $@
 
 clean:
-  rm -f $(OBJS) $(TARGET) report.txt
+	rm -f $(OBJS) $(TARGET) report.txt
