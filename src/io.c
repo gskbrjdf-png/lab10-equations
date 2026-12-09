@@ -2,6 +2,7 @@
 #include "io.h"
 #include "methods.h"
 #include "functions.h"
+#include <stdlib.h>
 
 void print_results_table(Equation eq, double a, double b, Result r1, Result r2, Result r3) {
     printf("\n--- Результаты для отрезка [%.2f, %.2f] ---\n", a, b);
