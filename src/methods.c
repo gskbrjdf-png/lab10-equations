@@ -140,6 +140,5 @@ Result solve_newton(Equation eq, double a, double b, double eps) {
         res.success = 1;
     }
 
- main
     return res;
 }
