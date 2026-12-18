@@ -72,7 +72,7 @@ int main() {
                     for (int i = 0; i < eq_count; i++) {
                         printf("\nУравнение: %s\n", eqs[i].name);
                         
-                        // Для примера берем отрезок [1.0, 2.0] (в идеале читать из файла)
+                        // Для примера берем отрезок [1.0, 2.0]
                         double a = 1.0; 
                         double b = 2.0;
                         double eps = 0.0001;
@@ -85,13 +85,13 @@ int main() {
                         // Вызов методов
                         Result res_bisect = solve_bisection(eqs[i], a, b, eps);
                         
-                        // Временно вызываем заглушки для других методов, 
-                        // пока второй сокомандник их не дописал. 
-                        // (Когда он напишет, эти строки заработают)
+                        
+                        // пока она их не дописал. 
+                        // (Когда она напишет, эти строки заработают)
                         Result res_chords = solve_chords(eqs[i], a, b, eps);
                         Result res_newton = solve_newton(eqs[i], a, b, eps);
 
-                        // Вывод красивой таблицы
+                        // Вывод таблицы
                         print_results_table(eqs[i], a, b, res_bisect, res_chords, res_newton);
                         
                         // Сохранение в отчет
